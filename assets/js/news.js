@@ -1,6 +1,6 @@
 /* Written automatically by .github/workflows/news.yml. Do not edit by hand. */
 window.NEWS_DATA = {
-  "generated": "2026-12-11 08:59 UTC",
+  "generated": "2026-12-12 05:27 UTC",
   "items": [
     {
       "title": "From Trump to Modi: How world leaders reacted to Gadi Eisenkot becoming new Israeli PM",
@@ -28,7 +28,6 @@ window.NEWS_DATA = {
   ],
   "feedsOk": [
     "The Hindu, International",
-    "Indian Express, World",
     "Times of India, World",
     "The Jerusalem Post",
     "BBC World"
@@ -36,6 +35,10 @@ window.NEWS_DATA = {
   "feedsFailed": [
     {
       "name": "Press Information Bureau",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Indian Express, World",
       "reason": "HTTP 403"
     },
     {
