@@ -1,6 +1,6 @@
 /* Written automatically by .github/workflows/news.yml. Do not edit by hand. */
 window.NEWS_DATA = {
-  "generated": "2026-12-18 04:35 UTC",
+  "generated": "2026-12-18 12:14 UTC",
   "items": [
     {
       "title": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
