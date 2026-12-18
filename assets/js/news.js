@@ -1,11 +1,11 @@
 /* Written automatically by .github/workflows/news.yml. Do not edit by hand. */
 window.NEWS_DATA = {
-  "generated": "2026-12-18 12:14 UTC",
+  "generated": "2026-12-18 21:42 UTC",
   "items": [
     {
-      "title": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
-      "link": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
-      "date": "2026-12-17",
+      "title": "Modi speaks to new Israel PM, commits to strengthening bilateral ties",
+      "link": "https://www.thehindu.com/news/national/modi-new-israel-pm-talk-over-phone-both-reaffirm-further-strengthening-ties/article71831460.ece",
+      "date": "2026-12-18",
       "source": "The Hindu, International",
       "tier": "press"
     }
